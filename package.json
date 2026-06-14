@@ -1,0 +1,55 @@
+{
+  "name": "figma-optimizer-hook",
+  "version": "0.1.0",
+  "description": "A Claude Code PostToolUse hook that token-optimizes the official Figma MCP's get_design_context output — compact, precision-annotated design context with no hallucinated UI. Reuses the official plugin's auth.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Pavle Aleksic",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlealeksic/figma-optimizer-hook.git"
+  },
+  "homepage": "https://github.com/pavlealeksic/figma-optimizer-hook#readme",
+  "bugs": {
+    "url": "https://github.com/pavlealeksic/figma-optimizer-hook/issues"
+  },
+  "keywords": [
+    "figma",
+    "mcp",
+    "claude-code",
+    "hook",
+    "design-to-code",
+    "tokens",
+    "llm"
+  ],
+  "bin": {
+    "figma-optimizer-hook": "dist/hook.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.26.0",
+    "@babel/traverse": "^7.26.0",
+    "@babel/types": "^7.26.0"
+  },
+  "devDependencies": {
+    "@types/babel__traverse": "^7.20.6",
+    "@types/node": "^20.14.0",
+    "tsup": "^8.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

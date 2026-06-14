@@ -1,0 +1,7 @@
+export default function NatashaRescheduledASessionWithYou() {
+  return (
+    <p className="[word-break:break-word] font-['Inter:Medium'] font-medium leading-[1.25] not-italic relative size-full text-[16px] text-black whitespace-nowrap" data-node-id="2930:3338">
+      Natasha rescheduled a session with you
+    </p>
+  );
+}

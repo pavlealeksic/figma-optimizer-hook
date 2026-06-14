@@ -1,0 +1,172 @@
+const imgDropdownArrow = "https://www.figma.com/api/mcp/asset/f857c779-b3c1-4940-ae27-bb397368f61c";
+const imgFrame10 = "https://www.figma.com/api/mcp/asset/efcb5600-d151-407f-bb88-6c692bb94df6";
+const imgFigure48400X400Png = "https://www.figma.com/api/mcp/asset/5724aa02-ae1d-4055-9bb8-e2d441e054f2";
+const imgUnsplashEt78QkMmQs1 = "https://www.figma.com/api/mcp/asset/0fee13b2-97d4-41b2-9518-37933754cab1";
+const imgNotification1 = "https://www.figma.com/api/mcp/asset/292a1a1d-c679-42e5-a8f9-5abfc563b2a6";
+const imgMenuBar1 = "https://www.figma.com/api/mcp/asset/cc5bd82d-f363-497f-b54b-ef3861d834de";
+const imgMessagesdarkblue2 = "https://www.figma.com/api/mcp/asset/c091058d-0e84-44e8-8e1e-52358e2c99ce";
+const imgLawlyOwl11 = "https://www.figma.com/api/mcp/asset/99d971f7-0c55-4afe-9296-6e8669b33972";
+const imgUnsplashEt78QkMmQs = "https://www.figma.com/api/mcp/asset/95c5c221-b8e1-4be4-a8ef-515c533394e8";
+const imgLine2 = "https://www.figma.com/api/mcp/asset/68e57198-4a3e-459b-a109-3aed6463d43b";
+
+function DropdownArrow({ className }: { className?: string }) {
+  return (
+    <div className={className || "h-[6px] relative w-[12px]"} data-node-id="3118:4266" data-name="dropdown arrow">
+      <div className="absolute inset-[-12.5%_-6.25%]">
+        <img alt="" className="block max-w-none size-full" src={imgDropdownArrow} />
+      </div>
+    </div>
+  );
+}
+
+export default function InternationalUserMobile() {
+  return (
+    <div className="bg-white drop-shadow-[0px_4px_2px_rgba(0,0,0,0.25)] relative size-full" data-node-id="2930:2572" data-name="international user mobile">
+      <div className="absolute contents left-[-19px] top-0" data-node-id="2930:2573">
+        <div className="absolute h-[367px] left-0 top-0 w-[390px]" data-node-id="2930:2574" data-name="app-root → ng-component">
+          <div className="absolute bottom-0 h-[307px] left-1/2 pointer-events-none top-[60px]">
+            <div className="-translate-x-1/2 bg-[rgba(255,255,255,0.9)] border-[#b5b5c3] border-b-[0.5px] border-solid h-[104px] pointer-events-auto sticky top-0 w-[390px]" data-node-id="2930:2575" data-name="app-header-homepage → Header">
+              <div className="absolute contents left-[61.81px] top-[17.42px]" data-node-id="2930:2576" data-name="Profile Picture" />
+              <div className="absolute content-stretch flex gap-[16px] items-start left-[75.81px] top-[25.5px]" data-node-id="2930:2578" data-name="User Content">
+                <div className="content-stretch flex items-end justify-end relative shrink-0" data-node-id="2930:2579">
+                  <div className="overflow-clip relative rounded-[60px] shrink-0 size-[40px]" data-node-id="2930:2580">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[60px] size-full" src={imgFrame10} />
+                    <div className="-translate-x-1/2 -translate-y-1/2 absolute left-[calc(50%-0.5px)] overflow-clip rounded-[1000px] size-[45px] top-[calc(50%+2px)]" data-node-id="2930:2581" data-name="Figure → 48-400x400.png">
+                      <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[1000px]">
+                        <img alt="" className="absolute h-[170.25%] left-[-11.03%] max-w-none top-[-15.34%] w-[113.64%]" src={imgFigure48400X400Png} />
+                      </div>
+                      <div className="absolute h-[200px] left-[-30px] top-0 w-[230.27px]" data-node-id="2930:2582" data-name="christina-wocintechchat-com-0Zx1bDv5BNY-unsplash 1" />
+                    </div>
+                    <div className="absolute border-4 border-solid border-white left-[-9.81px] overflow-clip rounded-[60px] size-[56px] top-[-9.5px]" data-node-id="2930:2583">
+                      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[60px] size-full" src={imgFrame10} />
+                      <div className="absolute content-stretch flex items-end justify-end left-[5px] size-[65px] top-0" data-node-id="2930:2584">
+                        <div className="overflow-clip relative rounded-[60px] shrink-0 size-[81px]" data-node-id="2930:2585">
+                          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[60px] size-full" src={imgFrame10} />
+                          <div className="-translate-x-1/2 -translate-y-1/2 absolute left-[calc(50%-5.5px)] overflow-clip rounded-[1000px] size-[60px] top-[calc(50%-5.5px)]" data-node-id="2930:2586" data-name="Figure → 48-400x400.png">
+                            <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[1000px]">
+                              <img alt="" className="absolute h-[170.25%] left-[-11.03%] max-w-none top-[-15.34%] w-[113.64%]" src={imgFigure48400X400Png} />
+                            </div>
+                            <div className="absolute h-[200px] left-[-30px] top-0 w-[230.27px]" data-node-id="2930:2587" data-name="christina-wocintechchat-com-0Zx1bDv5BNY-unsplash 1" />
+                            <div className="absolute h-[47px] left-[7px] overflow-clip rounded-[1000px] top-[5px] w-[49px]" data-node-id="2930:2588" data-name="Figure → 48-400x400.png">
+                              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[1000px]">
+                                <img alt="" className="absolute h-[170.25%] left-[-11.03%] max-w-none top-[-15.34%] w-[113.64%]" src={imgFigure48400X400Png} />
+                              </div>
+                              <div className="absolute h-[200px] left-[-30px] top-0 w-[230.27px]" data-node-id="2930:2589" data-name="christina-wocintechchat-com-0Zx1bDv5BNY-unsplash 1" />
+                              <div className="absolute contents left-0 top-[3px]" data-node-id="2930:2590">
+                                <div className="absolute content-stretch flex h-[44px] items-center left-0 top-[3px] w-[47px]" data-node-id="2930:2591" data-name="Right Side Menu">
+                                  <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="2930:2592">
+                                    <div className="col-1 ml-0 mt-0 relative row-1 size-[62px]" data-node-id="2930:2593" data-name="Right Side Menu" />
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="absolute content-stretch flex items-center left-[-5.81px] size-[49px] top-[-5.5px]" data-node-id="2930:2594" data-name="User Information">
+                      <div className="content-stretch flex items-center relative shrink-0" data-node-id="2930:2595" data-name="Profile Pict & Name">
+                        <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="2930:2596" data-name="Profile Picture">
+                          <div className="col-1 h-[106.875px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[6px_6px] mask-size-[57px_57px] ml-[-6px] mt-[-6px] relative row-1 w-[71.25px]" data-node-id="2930:2598" style={{ maskImage: `url("${imgUnsplashEt78QkMmQs}")` }} data-name="unsplash:et_78QkMMQs">
+                            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUnsplashEt78QkMmQs1} />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="2930:2599">
+                  <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.25] not-italic relative shrink-0 text-[18px] text-black whitespace-nowrap" data-node-id="2930:2600">
+                    Natasha B.
+                  </p>
+                </div>
+                <p className="[word-break:break-word] absolute font-['Inter:Semi_Bold'] font-semibold h-[16px] leading-[1.5] left-[57.19px] not-italic text-[14px] text-[color:var(--green1,#409261)] top-[18.5px] w-[61px]" data-node-id="2930:2601">
+                  Client
+                </p>
+              </div>
+              <div className="absolute h-[21px] left-[273px] top-[26px] w-[85px]" data-node-id="2930:2602" />
+              <div className="absolute flex h-[18px] items-center justify-center left-[29px] top-[35px] w-[9px]">
+                <div className="flex-none rotate-90">
+                  <DropdownArrow className="h-[9px] relative w-[18px]" />
+                </div>
+              </div>
+              <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal leading-[1.25] left-[133px] not-italic text-[12px] text-[color:var(--grey-text,#818181)] top-[70px] whitespace-nowrap" data-node-id="2930:2697">
+                International User - In X timezone
+              </p>
+            </div>
+          </div>
+          <div className="absolute h-0 left-[5px] top-[190.5px] w-[161px]" data-node-id="2930:2607">
+            <div className="absolute inset-[-1px_0_0_0]">
+              <img alt="" className="block max-w-none size-full" src={imgLine2} />
+            </div>
+          </div>
+          <div className="absolute bg-white border-[#d3d3d3] border-[1.4px] border-solid content-stretch flex items-center left-[166px] pl-[10px] pr-[8px] py-[6px] rounded-[22px] top-[181px]" data-node-id="2930:2608" data-name="Item">
+            <div className="[text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] flex flex-col font-['Inter:Medium'] font-medium justify-center leading-[0] not-italic relative shrink-0 text-[#272727] text-[10px] tracking-[-0.2px] whitespace-nowrap" data-node-id="2930:2609">
+              <p className="leading-[normal]">Tuesday</p>
+            </div>
+          </div>
+          <div className="absolute h-0 left-[224px] top-[190.5px] w-[161px]" data-node-id="2930:2610">
+            <div className="absolute inset-[-1px_0_0_0]">
+              <img alt="" className="block max-w-none size-full" src={imgLine2} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute contents left-[12px] top-[222px]" data-node-id="2930:2622">
+          <div className="absolute contents left-[12px] top-[222px]" data-node-id="2930:2623">
+            <div className="absolute content-stretch flex items-start left-[12px] top-[222px]" data-node-id="2930:2624">
+              <div className="bg-[#edf3f6] content-stretch flex h-[66px] items-start px-[16px] py-[8px] relative rounded-[12px] shrink-0 w-[167px]" data-node-id="2930:2644" data-name="Message Item">
+                <div className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[14px] text-black whitespace-nowrap" data-node-id="I2930:2644;1:576">
+                  <p className="leading-[1.5] mb-0 whitespace-pre">{`Lorem ipsum dolor `}</p>
+                  <p className="leading-[1.5] whitespace-pre">{`sit amet consectetur. `}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute content-stretch flex items-start justify-end left-[83px] top-[307px] w-[292px]" data-node-id="2930:2645">
+          <div className="bg-[var(--color-15,rgba(100,176,215,0.6))] content-stretch flex items-start px-[16px] py-[8px] relative rounded-[12px] shrink-0 w-[292px]" data-node-id="2930:2646" data-name="Message Item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[14px] text-black whitespace-nowrap" data-node-id="I2930:2646;1:578">
+              Lorem ipsum dolor sit amet consectetur.
+            </p>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 absolute h-[19px] left-1/2 top-[193px] w-[428px]" data-node-id="2930:2670" />
+        <div className="absolute bg-[var(--color-2,#dbecf7)] h-[29px] left-[265px] rounded-[10px] top-[86px] w-[106px]" data-node-id="3147:4618" data-name="Link">
+          <div className="-translate-x-1/2 -translate-y-1/2 absolute contents left-[calc(50%-0.5px)] top-1/2" data-node-id="3147:4619">
+            <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Inter:Semi_Bold'] font-semibold justify-center leading-[0] left-[calc(50%-0.5px)] not-italic text-[12px] text-[color:var(--color-3,#162a3d)] text-center top-1/2 whitespace-nowrap" data-node-id="3147:4620">
+              <p className="leading-[22.5px]">View Details</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute contents left-0 top-0" data-node-id="3749:4390">
+        <div className="absolute bottom-0 h-[60px] left-1/2 pointer-events-none top-0">
+          <div className="-translate-x-1/2 bg-[rgba(255,255,255,0.9)] h-[60px] pointer-events-auto shadow-[0px_4px_15px_0px_rgba(0,0,0,0.07)] sticky top-0 w-[390px]" data-node-id="3749:4391" data-name="app-header-homepage → Header">
+            <div className="absolute contents left-[22px] top-[20px]" data-node-id="3749:4392">
+              <div className="absolute h-[22px] left-[346px] top-[20px] w-[21px]" data-node-id="3749:4393" data-name="notification 1">
+                <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                  <img alt="" className="absolute h-[92.59%] left-[3.04%] max-w-none top-[3.7%] w-[93.92%]" src={imgNotification1} />
+                </div>
+              </div>
+              <div className="absolute h-[19px] left-[22px] top-[22px] w-[28px]" data-node-id="3749:4394" data-name="menu bar 1">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgMenuBar1} />
+              </div>
+              <div className="absolute h-[20px] left-[308px] top-[21px] w-[20.661px]" data-node-id="3749:4395" data-name="messagesdarkblue 2">
+                <img alt="" className="absolute inset-0 max-w-none object-contain pointer-events-none size-full" src={imgMessagesdarkblue2} />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[29px] left-[138px] top-[14px] w-[115px]" data-node-id="3749:4396" data-name="lawly-owl1 1">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLawlyOwl11} />
+        </div>
+      </div>
+      <div className="-translate-y-1/2 [text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] absolute flex flex-col font-['Inter:Medium'] font-medium h-[8.448px] justify-center leading-[0] left-[181px] not-italic text-[#b6b6b6] text-[11px] top-[292.22px] tracking-[-0.22px] w-[43px]" data-node-id="2930:2681">
+        <p className="leading-[normal]">{`4:23 PM `}</p>
+      </div>
+      <div className="-translate-y-1/2 [text-box-edge:cap_alphabetic] [text-box-trim:trim-both] [word-break:break-word] absolute flex flex-col font-['Inter:Medium'] font-medium h-[8.448px] justify-center leading-[0] left-[32px] not-italic text-[#b6b6b6] text-[11px] top-[340.22px] tracking-[-0.22px] w-[43px]" data-node-id="2930:2682">
+        <p className="leading-[normal]">{`4:23 PM `}</p>
+      </div>
+    </div>
+  );
+}

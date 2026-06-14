@@ -1,0 +1,24 @@
+const imgDropdownArrow = "https://www.figma.com/api/mcp/asset/c607df6e-86d9-4570-a24e-9ca01bb7a09a";
+
+function DropdownArrow({ className }: { className?: string }) {
+  return (
+    <div className={className || "h-[6px] relative w-[12px]"} data-node-id="3118:4266" data-name="dropdown arrow">
+      <div className="absolute inset-[-12.5%_-6.25%]">
+        <img alt="" className="block max-w-none size-full" src={imgDropdownArrow} />
+      </div>
+    </div>
+  );
+}
+
+export default function Group57211() {
+  return (
+    <div className="contents relative size-full" data-node-id="2931:3466">
+      <div className="absolute bg-white h-[60px] left-0 top-0 w-[753px]" data-node-id="2931:4026" />
+      <div className="absolute bg-[rgba(255,162,0,0.2)] h-[60px] left-0 top-0 w-[753px]" data-node-id="2930:3336" />
+      <DropdownArrow className="absolute h-[6px] left-0 top-0 w-[12px]" />
+      <p className="[word-break:break-word] absolute font-['Inter:Medium'] font-medium leading-[1.25] left-0 not-italic text-[16px] text-black top-0 whitespace-nowrap" data-node-id="2930:3338">
+        Natasha rescheduled a session with you
+      </p>
+    </div>
+  );
+}
